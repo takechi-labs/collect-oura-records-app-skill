@@ -15,7 +15,7 @@ Oura Ring のデータを取得し、Notionの「OuraRing」配下の4つのDB�
 Claude Code では、次のようにクローンする。
 
 ```bash
-git clone https://github.com/junyatakechi/collect-oura-records-app-skill.git ~/.claude/skills/collect-oura-records-app-skill
+git clone https://github.com/takechi-labs/collect-oura-records-app-skill.git ~/.claude/skills/collect-oura-records-app-skill
 ```
 
 Codex では、`~/.claude/skills/` を `~/.agents/skills/` に替えてクローンする。
